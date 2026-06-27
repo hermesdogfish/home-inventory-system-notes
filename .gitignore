@@ -1,0 +1,10 @@
+# Keep this repository docs-only.
+.env
+*.env
+*.sqlite3
+*.db
+data/
+uploads/
+__pycache__/
+.venv/
+.DS_Store
